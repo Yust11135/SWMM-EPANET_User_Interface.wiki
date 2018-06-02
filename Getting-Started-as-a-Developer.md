@@ -22,7 +22,7 @@ In libs, choose gdal-filegdb, python-devel and setuptools.
 10. Download SciPy as a package from: http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy get the latest scipy that has cp27 and win_amd64 in the file name, for example: scipy-0.18.0-cp27-cp27m-win_amd64.whl
 11. Download Pandas as a package from: http://www.lfd.uci.edu/~gohlke/pythonlibs/#pandas get the latest that has cp27 and win_amd64 in the file name, for example: pandas-0.19.0-cp27-cp27m-win_amd64.whl
 12. To install pip, securely download [get-pip.py](https://bootstrap.pypa.io/get-pip.py).
-Inspect get-pip.py for any malevolence and save it to C:\OSGeo4W64///
+Inspect get-pip.py for any malevolence and save it to C:\OSGeo4W64\bin
 
 13. Open an OSGeo4W Shell using the icon the installer created on the desktop. Ignore insecure platform warnings and issue the following commands:
 * python get-pip.py
