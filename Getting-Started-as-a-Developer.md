@@ -15,7 +15,8 @@ https://www.jetbrains.com/pycharm/ This is the recommended development environme
 4. Local Package Directory: C:\OSGeo4W64\Temp Start menu name: the default is fine.
 5. Select Your Internet Connection: probably "Direct Connection" or consult your local computer support.
 6. Choose a Download Site: select the http://download.osgeo.org.
-7. Select Packages: (Note: for some packages there is a -dev version also available that you do not want.) In command line utilities, select: python-core, python-tools. python-tcltk, setup, shell. In desktop, select ### qgis-ltr-full. 
+7. Select Packages: (Note: for some packages there is a -dev version also available that you do not want.) In command line utilities, select: python-core, python-tools. python-tcltk, setup, shell. 
+### In desktop, select qgis-ltr-full. 
 In libs, choose gdal-filegdb, python-devel and setuptools.
 8. The next step will warn that additional packages need to be installed. Make sure "Install these packages" is selected, press Next, agree to several licenses, then wait a while for all the parts to be downloaded and installed.
 9. In Control Panel/System/Advanced/Environment Variables/User, set some variables: (Note: PATH will likely already have a value. You can keep this value by putting the new value first, then a semicolon, then the existing value. Remove any existing parts of the path that reference Anaconda or Python.)
