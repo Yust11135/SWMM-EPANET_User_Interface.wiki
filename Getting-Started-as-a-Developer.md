@@ -30,13 +30,13 @@ https://www.jetbrains.com/pycharm/ This is the recommended development environme
 11. Download SciPy as a package from: http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy get the latest scipy that has cp27 and win_amd64 in the file name, for example: scipy-0.18.0-cp27-cp27m-win_amd64.whl
 12. Download Pandas as a package from: http://www.lfd.uci.edu/~gohlke/pythonlibs/#pandas get the latest that has cp27 and win_amd64 in the file name, for example: pandas-0.19.0-cp27-cp27m-win_amd64.whl
 13. Open an OSGeo4W Shell using the icon the installer created on the desktop. Ignore insecure platform warnings and issue the following commands:
-python -m pip install --upgrade pip
-pip install qtconsole
-pip install enum34
-pip install matplotlib --upgrade
-It is fine if the following two uninstall commands fail:
-pip uninstall numpy
-pip uninstall scipy
-pip install numpy- filename downloaded above.whl
-pip install scipy- filename downloaded above.whl 
-pip install pandas- filename downloaded above.whl
+* python -m pip install --upgrade pip
+* pip install qtconsole
+* pip install enum34
+* pip install matplotlib --upgrade
+* It is fine if the following two uninstall commands fail:
+* pip uninstall numpy
+* pip uninstall scipy
+* pip install numpy- filename downloaded above.whl
+* pip install scipy- filename downloaded above.whl 
+* pip install pandas- filename downloaded above.whl
