@@ -19,11 +19,12 @@ https://www.jetbrains.com/pycharm/ This is the recommended development environme
 8. The next step will warn that additional packages need to be installed. Make sure "Install these packages" is selected, press Next, agree to several licenses, then wait a while for all the parts to be downloaded and installed.
 9. In Control Panel/System/Advanced/Environment Variables/User, set some variables: (Note: PATH will likely already have a value. You can keep this value by putting the new value first, then a semicolon, then the existing value. Remove any existing parts of the path that reference Anaconda or Python.)
 
-OSGEO4W_ROOT=C:\OSGeo4W64 QGIS=C:\OSGeo4W64\apps\qgis
-QGIS_PREFIX_PATH=C:\OSGeo4W64\apps\qgis
-PATH=C:\OSGeo4W64\bin;C:\OSGeo4W64\apps\qgis\bin
-PYTHONHOME=C:\OSGeo4W64\apps\Python27
-PYTHONPATH=C:\OSGeo4W64\apps\qgis\python
+* OSGEO4W_ROOT=C:\OSGeo4W64 
+* QGIS=C:\OSGeo4W64\apps\qgis
+* QGIS_PREFIX_PATH=C:\OSGeo4W64\apps\qgis
+* PATH=C:\OSGeo4W64\bin;C:\OSGeo4W64\apps\qgis\bin
+* PYTHONHOME=C:\OSGeo4W64\apps\Python27
+* PYTHONPATH=C:\OSGeo4W64\apps\qgis\python
 
 10. NumPy and SciPy are not correctly installed by the default pip commands, so they need special steps: Download NumPy as a package from: http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy get the latest numpy+mkl that has cp27 and win_amd64 in the file name, for example: numpy-1.11.1+mkl-cp27-cp27m-win_amd64.whl
 11. Download SciPy as a package from: http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy get the latest scipy that has cp27 and win_amd64 in the file name, for example: scipy-0.18.0-cp27-cp27m-win_amd64.whl
