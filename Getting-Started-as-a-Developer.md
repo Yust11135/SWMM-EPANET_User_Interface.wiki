@@ -9,8 +9,8 @@ https://git-scm.com/downloads
 https://www.jetbrains.com/pycharm/ This is the recommended development environment, but you can use your favorite Python development environment.
 
 # Install QGIS
-Visit https://www.qgis.org/en/site/forusers/download.html and under "For Advanced Users" get the OSGeo4W Network Installer (64 bit)
-Run the installer and choose "Advanced Install" then "Install from Internet"
+1. Visit https://www.qgis.org/en/site/forusers/download.html and under "For Advanced Users" get the OSGeo4W Network Installer (64 bit)
+2. Run the installer and choose "Advanced Install" then "Install from Internet"
 Root Directory: C:\OSGeo4W64 (adjust instructions below if not) and "Install For All Users". Allow it to "Create icon on Desktop" and "Add icon to Start Menu"
 Local Package Directory: C:\OSGeo4W64\Temp Start menu name: the default is fine.
 Select Your Internet Connection: probably "Direct Connection" or consult your local computer support.
