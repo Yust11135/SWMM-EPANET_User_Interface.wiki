@@ -25,6 +25,8 @@ In libs, choose gdal-filegdb, python-devel and setuptools.
 Inspect get-pip.py for any malevolence and save it to C:\OSGeo4W64\bin
 
 13. Open an OSGeo4W Shell using the icon the installer created on the desktop. Ignore insecure platform warnings and issue the following commands:
+* pushd c:\osgeo4w64\bin
+* python -m pip uninstall pip
 * python get-pip.py
 * python -m pip install --upgrade pip
 * pip install qtconsole
